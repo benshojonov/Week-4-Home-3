@@ -252,6 +252,7 @@ margin-bottom: 70px;
 .section5{
     margin: auto;
     max-width: 1200px;
+
 }
 .top{
     display: flex;
@@ -303,6 +304,74 @@ margin-bottom: 70px;
     text-align: center;
     margin-bottom: 30px;
 }
+.section7{
+    margin: auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #EAF2F5;
+    padding: 40px 50px;
+    border-radius: 30px;
+    margin-top: 40px;
+}
+.yota{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-top: 20px;
+}
+.yota p{
+    font-size: 17px;
+    color: #22253B;
+}
+.fed{
+    font-size: 18px;
+    color: white;
+    background-color: #F15525;
+    border-radius: 82px;
+    padding: 20px 100px;
+    border: none;
+}
+.section8{
+    margin: auto;
+    max-width: 1200px;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.j{
+    color: #38BFF2;
+}
+.f{
+    color: #22253B;
+}
+.logo p{
+    color: #8E8E8E;
+}
+.part3 p{
+    margin-top: 86px;
+color: #8E8E8E;
+}
+.part2 p{
+    margin-bottom: 25px;
+}
+.fin{
+    display: flex;
+    gap: 130px;
+}
+.pl{
+    margin: auto;
+    max-width: 1200px;
+    color: #D8D8D8;
+    margin-top: 50px;
+}
+
 
 
 
