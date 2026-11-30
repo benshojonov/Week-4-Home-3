@@ -280,6 +280,35 @@ margin-bottom: 70px;
     color: #22253B;
     font-size: 18px;
 }
+.section6{
+    margin: auto;
+    max-width: 1200px;
+}
+.top2{
+    display: flex;
+    justify-content: space-between;
+}
+.quti1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.quti1 p{
+    color: #22253B;
+    font-size: 16px;
+}
+.l{
+    font-size: 46px;
+    color: #22253B;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
 
 
 
