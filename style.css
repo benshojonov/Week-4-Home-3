@@ -42,9 +42,44 @@ header{
     align-items: center;
     gap: 8px;
 }
+.section1{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+}
 
-
-
+.right p{
+    color: #22253B;
+    font-size: 16px;
+    margin-top: 14px;
+    margin-bottom: 18px;
+}
+.right h2{
+font-size: 46px;
+margin-bottom: 30px;
+}
+span{
+    color: #F15525;
+}
+.set{
+    color: white;
+    background-color: #F15525;
+    border-radius: 82px;
+    padding: 15px 15px;
+    border: none;
+}
+.ik{
+    text-align: center;
+}
+.in{
+    margin-top: 30px;
+    background-color: aliceblue;
+    border-radius: 50%;
+    padding: 15px;
+}
 
 
 
