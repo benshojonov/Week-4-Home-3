@@ -368,8 +368,9 @@ color: #8E8E8E;
 .pl{
     margin: auto;
     max-width: 1200px;
-    color: #D8D8D8;
+    color: #22253B;
     margin-top: 50px;
+    margin-bottom: 30px;
 }
 footer{
     margin: auto;
@@ -390,8 +391,8 @@ footer p{
 }
 .table{
     display: flex;
-    justify-content: center;
-    flex-direction: column;
+   
+flex-direction: column;
 }
 .table img{
     margin-top: 40px;
