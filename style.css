@@ -389,11 +389,10 @@ footer p{
 .finish p{
     color: #8E8E8E;
 }
-.table{
+/* .table{
     display: flex;
-   
-flex-direction: column;
-}
+   flex-direction: column;
+} */
 .table img{
     margin-top: 40px;
     border-radius: 25px;
